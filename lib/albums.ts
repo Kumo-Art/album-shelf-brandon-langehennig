@@ -6,7 +6,7 @@ export const albums = [
         releaseyear: 2022,
         genre: "hyperpop/midwest-emo",
         rating: 10,
-        img:  "../public/Brakence_-_Hypochondriac.jpg"
+        img:  "/BrakenceHypochondriac.jpg"
     },
     {
         artist: "brakence",
@@ -14,7 +14,7 @@ export const albums = [
         releaseyear: 2026,
         genre: "hyperpop/midwest-emo",
         rating: 9,
-        img: "../public/marroW.jpg"
+        img: "/marroW.jpg"
     },
     {
         artist: "Bilmuri",
@@ -22,7 +22,7 @@ export const albums = [
         releaseyear: 2026,
         genre: "pop-punk/country-core",
         rating: 9,
-        img: "../public/bilmuri-kinda-hard.jpg"
+        img: "/kindahard.jpg"
     },
     {
         artist: "Bilmuri",
@@ -30,7 +30,7 @@ export const albums = [
         releaseyear: 2024,
         genre: "pop-punk/country-core",
         rating: 9,
-        img: "../public/bilmuri-american-motorsports.jpg"
+        img: "/motorsports.jpg"
     },
     {
         artist: "The Home Team",
@@ -38,7 +38,7 @@ export const albums = [
         releaseyear: 2025,
         genre: "heavypop/pop-punk/pop",
         rating: 10,
-        img: "../public/the-home-team.jpg"
+        img: "/hometeam.jpg"
     },
     {
         artist: "Bring Me The Horizon",
@@ -46,23 +46,23 @@ export const albums = [
         releaseyear: 2024,
         genre: "metalcore/alternative",
         rating: 8,
-        img: "../public/Post_Human_NeX_GEn.png"
+        img: "/PostHumanNeXGEn.png"
     },
     {
         artist: "ATLUS Sound Team",
         album: "Persona 5 Original Soundtrack",
         releaseyear: 2017,
-        genre: "jazz rock",
+        genre: "jazz rock/game",
         rating: 9,
-        img: "../public/persona-5.jpg"
+        img: "/persona5.jpg"
     },
     {
         artist: "Lorien Testard",
         album: "Clair Obscur: Expedition 33 (Original Sound Track )",
         releaseyear: 2025,
-        genre: "folk/opera",
+        genre: "folk/opera/game",
         rating: 10,
-        img: "../public/e33.jpg"
+        img: "/e33.jpg"
     },
     {
         artist: "Arcane",
@@ -70,7 +70,7 @@ export const albums = [
         releaseyear: 2024,
         genre: "metal/pop/hip-hop",
         rating: 8,
-        img: "../public/arcane.jpg"
+        img: "/arcane.jpg"
     },
     {
         artist: "Sleep Token",
@@ -78,15 +78,15 @@ export const albums = [
         releaseyear: 2025,
         genre: "alternative/metal/electronic",
         rating: 10,
-        img: "../public/Even_in_Arcadia.jpg"
+        img: "/Arcadia.jpg"
     },
     {
         artist: "Yoko Shimomura and Hikaru Utada",
         album: "Kingdom Hearts -HD 2.5 ReMIX-(Original Soundtrack)",
         releaseyear: 2023,
-        genre: "Orchestral/pop/electronic",
+        genre: "Orchestral/pop/electronic/game",
         rating: 9,
-        img: "../public/kingdom hearts 2.jpg"
+        img: "/kingdomhearts2.jpg"
     }
 
 ]
