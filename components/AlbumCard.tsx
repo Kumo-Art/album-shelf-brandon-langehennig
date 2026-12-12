@@ -21,7 +21,7 @@ const AlbumCard = ({artist, album, releaseyear, genre, rating, img}: AlbumCardPr
              alt="album image"
              width={100}
              height={100}
-             sizes="(max-width: 100px) (max-height: auto)"
+             sizes="(max-width: 300px) (max-height: 300px)"
              className="h-100 w-100"
        />
         
