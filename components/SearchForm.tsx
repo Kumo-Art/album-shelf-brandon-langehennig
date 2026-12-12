@@ -1,4 +1,6 @@
 import { FormEvent } from "react"
+import AlbumList from "./AlbumList";
+import { albums } from "@/lib/albums";
 
 interface SearchFormProps {
     search: string;
@@ -15,19 +17,19 @@ const SearchForm = ({search, setSearch, onSubmit}: SearchFormProps) => {
         <form onSubmit={onSubmit} className="flex justify-center gap-10">
             <button onClick={() => {
                 setSearch("hyperpop")
-            }} type="submit" className="border border-amber-300 rounded-sm p-2">hyperpop</button>
+            }} type="submit" className="border border-amber-300 rounded-sm p-2 hover:bg-pink-400">hyperpop</button>
             <button onClick={() => {
                 setSearch("pop-punk")
-            }} type="submit" className="border border-amber-300 rounded-sm p-2">pop-punk</button>
+            }} type="submit" className="border border-amber-300 rounded-sm p-2 hover:bg-green-800">pop-punk</button>
             <button onClick={() => {
                 setSearch("metal")
-            }} type="submit" className="border border-amber-300 rounded-sm p-2">metal</button>
+            }} type="submit" className="border border-amber-300 rounded-sm p-2 hover:bg-red-500">metal</button>
             <button onClick={() => {
                 setSearch("game")
-            }} type="submit" className="border border-amber-300 rounded-sm p-2">game</button>
+            }} type="submit" className="border border-amber-300 rounded-sm p-2 hover:bg-cyan-500">game</button>
             <button onClick={() => {
-                setSearch("all")
-            }} type="submit" className="border border-amber-300 rounded-sm p-2">all</button>
+                setSearch("")
+            }} type="submit" className="border border-amber-300 rounded-sm p-2 hover:bg-amber-50 hover:text-black">all</button>
         </form>
     </div>
   )

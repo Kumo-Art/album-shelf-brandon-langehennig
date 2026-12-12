@@ -14,7 +14,7 @@ interface AlbumCardProps {
 
 const AlbumCard = ({artist, album, releaseyear, genre, rating, img}: AlbumCardProps) => {
   return (
-    <li>
+    <li className="border-4 border-amber-300 m-10">
       
        <Image 
              src={img}
@@ -24,13 +24,13 @@ const AlbumCard = ({artist, album, releaseyear, genre, rating, img}: AlbumCardPr
              sizes="(max-width: 100px) (max-height: auto)"
              className="h-100 w-100"
        />
-       
-         <span>{artist}</span>
-         <span>{album}</span>
-         <span>{releaseyear}</span>
-         <span>{genre}</span>
-         <span>{rating}</span>
-
+        
+         <span className="m-10 flex flex-wrap text-2xl font-bold">Artist:   {artist}</span>
+         <span className="m-10 flex flex-wrap text-xl" >Album Name: {album}</span>
+         <span className="m-10 flex flex-wrap text-xl" >Release Year: {releaseyear}</span>
+         <span className="m-10 flex flex-wrap text-xl" >Genre: {genre}</span>
+         <span className="m-10 flex flex-wrap text-xl" >Rating: {rating}</span>
+          
 
 
 
